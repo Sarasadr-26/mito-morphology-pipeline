@@ -1,0 +1,14 @@
+name: mito-image
+channels:
+  - conda-forge
+dependencies:
+  - scikit-image
+  - matplotlib
+  - pandas
+  - python=3.11
+  - scipy
+  - numpy
+  - scikit-learn
+  - tifffile
+  - jupyterlab
+prefix: C:\Users\Sadrsar1\miniforge3\envs\mito-image

@@ -1,0 +1,8 @@
+# Raw and derived data: never committed
+data/raw/
+data/processed/
+*.czi
+
+# Python clutter
+__pycache__/
+.ipynb_checkpoints/
