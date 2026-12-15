@@ -2,13 +2,16 @@ name: mito-image
 channels:
   - conda-forge
 dependencies:
-  - scikit-image
-  - matplotlib
-  - pandas
   - python=3.11
-  - scipy
   - numpy
+  - scipy
+  - pandas
+  - scikit-image
   - scikit-learn
+  - matplotlib
   - tifffile
   - jupyterlab
-prefix: C:\Users\Sadrsar1\miniforge3\envs\mito-image
+  - pip
+  - pip:
+      - bioio
+      - bioio-czi
